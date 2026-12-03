@@ -21,7 +21,7 @@ jobs:
         run: go test -v ./...
 
       - name: Archive
-        uses: actions/upload-artifact@v3.2.1
+        uses: actions/upload-artifact@v4.6.2
         with:
           name: binary
           path: cloner
@@ -64,7 +64,7 @@ jobs:
           images: ghcr.io/${{ github.repository }}
 
       - name: Download binary
-        uses: actions/download-artifact@v3.0.2
+        uses: actions/download-artifact@v4.3.0
         with:
           name: binary
 
